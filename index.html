@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFB300">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="S.Vault - demo wallet for the SkillChain ecosystem. No real money.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="S.Vault">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>S.Vault - Demo Wallet</title>
+</head>
+<body>
+  <div id="app">
+    <div class="demo-banner">DEMO ONLY - No real money - Simulated balances</div>
+
+    <section id="screen-welcome" class="screen welcome">
+      <div class="welcome-glow"></div>
+      <img class="hero-logo" src="assets/icon.svg" alt="S.Vault logo">
+      <h1 class="brand-title">S.Vault</h1>
+      <p class="brand-tag">The SkillChain wallet, reimagined.</p>
+      <p class="brand-desc">
+        A futuristic wallet for the SkillChain creator ecosystem. Hold S-Coins and E-Coins,
+        track every transaction and manage memberships - all in one place.
+      </p>
+      <div class="welcome-actions">
+        <button class="btn primary block" data-open-auth="register">Create Account</button>
+        <button class="btn ghost block" data-open-auth="login">Sign In</button>
+      </div>
+      <p class="legal-links">
+        <button class="link" data-action="terms">Terms of Service</button>
+        <span>·</span>
+        <button class="link" data-action="privacy">Privacy Policy</button>
+      </p>
+      <p class="footnote">Prototype build - demonstration only. Not a bank or licensed financial institution.</p>
+    </section>
+
+    <section id="screen-app" class="screen hidden">
+      <header class="topbar">
+        <div class="brand">
+          <img class="topbar-logo" src="assets/icon.svg" alt="">
+          <span class="topbar-name">S.Vault</span>
+          <span class="badge-demo">DEMO</span>
+        </div>
+        <div class="topbar-right">
+          <button id="btn-install" class="btn tiny hidden">Install</button>
+          <span id="user-name" class="user-name"></span>
+          <button class="btn tiny ghost" data-action="logout">Log out</button>
+        </div>
+      </header>
+
+      <nav class="tabs" id="tabs">
+        <button data-view="wallet" class="active">Wallet</button>
+        <button data-view="market">Marketplace</button>
+        <button data-view="membership">Membership</button>
+        <button data-view="settings">Settings</button>
+      </nav>
+
+      <main id="main"></main>
+    </section>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
